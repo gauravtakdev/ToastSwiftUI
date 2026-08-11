@@ -11,6 +11,11 @@ messages, colors, and actions.
 <img width="385" height="860" alt="Screenshot 2026-08-11 at 7 58 16 PM" src="https://github.com/user-attachments/assets/4531981e-5aa2-4242-9fa6-d69bd00ba898" />
 
 
+
+https://github.com/user-attachments/assets/9954c46f-9191-44d9-b6ec-fd147a58cb3b
+
+
+
 ## ✨ Features
 
 The demo application showcases:
