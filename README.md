@@ -10,10 +10,7 @@ messages, colors, and actions.
 ---
 <img width="385" height="860" alt="Screenshot 2026-08-11 at 7 58 16 PM" src="https://github.com/user-attachments/assets/4531981e-5aa2-4242-9fa6-d69bd00ba898" />
 
-
-
-https://github.com/user-attachments/assets/9954c46f-9191-44d9-b6ec-fd147a58cb3b
-
+<img width="1512" height="982" alt="Screenshot" src="https://github.com/user-attachments/assets/c300f7b3-ded1-4e09-8496-59e0fb729366" />
 
 
 ## ✨ Features
