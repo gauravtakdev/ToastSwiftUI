@@ -63,6 +63,7 @@ SwiftUI application.
 
 ```bash
 git clone https://github.com/gauravtakdev/ToastViewSwiftUIExample.git
+```
 
 2. Open the project
 
